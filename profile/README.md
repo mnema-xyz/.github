@@ -25,7 +25,7 @@ One of you hosts it, everyone else joins with a link.</p>
 | [**talk-desktop**](https://github.com/mnema-xyz/talk-desktop) | The desktop app for Windows, macOS and Linux. Holds all your communities side by side and runs a signed web bundle it verifies itself. | AGPL-3.0 |
 | [**bot-sdk-js**](https://github.com/mnema-xyz/bot-sdk-js) | The official TypeScript SDK for bots: REST, gateway, slash commands, components and modals. `npm install @mnema-xyz/bot-sdk` | MIT |
 | [**bot-sdk-go**](https://github.com/mnema-xyz/bot-sdk-go) | The official Go SDK for bots, with the same REST, gateway and interaction surface. `go get github.com/mnema-xyz/bot-sdk-go` | MIT |
-| [**talk-mnemo-bot**](https://github.com/mnema-xyz/talk-mnemo-bot) | Mnemo, a self-hosted helper bot built on the SDK. Bring your own AI provider and key. | MIT |
+| [**talk-mnemo-bot**](https://github.com/mnema-xyz/talk-mnemo-bot) | Mnemo, a self-hosted AI helper bot built on the SDK. Bring your own AI provider and key. | MIT |
 
 ### What we stand for
 
